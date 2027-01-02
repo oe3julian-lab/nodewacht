@@ -1,8 +1,8 @@
 # Einstellungen für die Webseite auf GitHub Pages (keine Software, nur Titel und Beschreibung für Suchmaschinen)
 title: NODEWACHT – Leitstand für LoRa-Mesh
 description: >-
-  LoRa-Mesh-Funknetz live im Browser: Live-Radar, Chat ohne Handynetz, Gruppen per QR-Code und
-  Web-Flasher für Heltec V3/V2 – ohne Anmeldung, ohne App. Off-Grid-Kommunikation aus Österreich.
+  LoRa-Mesh-Funknetz live im Browser: Live-Radar, Chat ohne Handynetz, Gruppen und private Kanäle
+  per QR-Code, Web-Flasher für Heltec V4, V3 und V2 – ohne Anmeldung, ohne App. Off-Grid aus Österreich.
 url: https://oe3julian-lab.github.io
 baseurl: /nodewacht
 lang: de-AT
@@ -21,5 +21,53 @@ defaults:
   - scope: { path: "" }
     values:
       image: /assets/social-preview.png
+  - scope: { path: "docs/en" }
+    values:
+      lang: en
+  - scope: { path: "docs/einrichtung.md" }
+    values:
+      description: >-
+        Schritt für Schritt: Heltec-Funkgerät einrichten, mit dem Browser verbinden und ins LoRa-Mesh-Netz funken – ohne App und ohne Anmeldung.
+  - scope: { path: "docs/flasher.md" }
+    values:
+      description: >-
+        Firmware für Heltec V4, V3 und V2 direkt im Browser flashen – mit EU_868-Frequenz, WLAN-Daten und Prüfsumme. Keine Installation, keine Kommandozeile.
+  - scope: { path: "docs/kommandocenter.md" }
+    values:
+      description: >-
+        Das NODEWACHT-Kommandocenter: Chat ohne Handynetz, Gruppen, private Kanäle per QR-Code, Geräteeinstellungen und Fernverwaltung – alles im Browser.
+  - scope: { path: "docs/fernzugriff.md" }
+    values:
+      description: >-
+        Den eigenen LoRa-Node übers Internet bedienen: Fernzugriff per Zugangscode über nodewacht.at, auch vom iPhone in Safari.
+  - scope: { path: "docs/faq.md" }
+    values:
+      description: >-
+        Fragen und Lösungen zu NODEWACHT: Bluetooth-Verbindung, Flashen, Frequenzen EU_868 und EU_433, Datenschutz und Fehlersuche.
+  - scope: { path: "docs/en/setup.md" }
+    values:
+      description: >-
+        Step by step: set up a Heltec radio, connect it from your browser and join the LoRa mesh network – no app, no account.
+      lang: en
+  - scope: { path: "docs/en/flasher.md" }
+    values:
+      description: >-
+        Flash firmware to Heltec V4, V3 and V2 right from your browser – with EU_868 frequency, Wi-Fi credentials and checksum. No install, no command line.
+      lang: en
+  - scope: { path: "docs/en/command-center.md" }
+    values:
+      description: >-
+        The NODEWACHT command center: off-grid chat, groups, private channels via QR code, device settings and remote admin – all in the browser.
+      lang: en
+  - scope: { path: "docs/en/remote-access.md" }
+    values:
+      description: >-
+        Control your own LoRa node over the internet: remote access with an access code via nodewacht.at, even from Safari on iPhone.
+      lang: en
+  - scope: { path: "docs/en/faq.md" }
+    values:
+      description: >-
+        Questions and answers about NODEWACHT: Bluetooth connection, flashing, EU_868 and EU_433 frequencies, privacy and troubleshooting.
+      lang: en
 webmaster_verifications:
   google: B62UOAjorqQ_be2-d_LyAMBHwlGYxzYqyBcLDsc_eLg

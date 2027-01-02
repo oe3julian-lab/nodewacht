@@ -33,6 +33,6 @@ On ESP32 devices WiFi turns Bluetooth off. With the NODEWACHT Edition, Bluetooth
 Command Center → **Info** → *download source code*. The firmware and its source are linked in the flasher.
 
 **How do I report a problem or suggest an idea?**
-On the project page under [Issues → New issue](https://github.com/oe3julian-lab/nodewacht/issues/new/choose) you'll find ready-made forms for *problem*, *idea* and *question*. Please don't include message contents, keys or exact locations.
+On the project page under [Issues → New issue](https://github.com/oe3julian-lab/nodewacht/issues/new/choose) you'll find ready-made forms for *problem* and *idea*. Questions, experiences and your stations belong in [Discussions](https://github.com/oe3julian-lab/nodewacht/discussions). Please don't include message contents, keys or exact locations.
 
 ← [Back to overview](../../README.md#-in-english)

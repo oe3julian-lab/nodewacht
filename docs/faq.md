@@ -33,4 +33,4 @@ Bei ESP32-Geräten schaltet WLAN Bluetooth ab. Mit der NODEWACHT-Edition kommt B
 Kommandocenter → **Info** → *Quellcode herunterladen*. Die Firmware samt Quellcode ist im Flasher verlinkt.
 
 **Wie melde ich ein Problem oder eine Idee?**
-Auf der Projektseite unter [Issues → New issue](https://github.com/oe3julian-lab/nodewacht/issues/new/choose) gibt es fertige Formulare für *Problem*, *Idee* und *Frage*. Bitte keine Nachrichteninhalte, Schlüssel oder genauen Standorte angeben.
+Auf der Projektseite unter [Issues → New issue](https://github.com/oe3julian-lab/nodewacht/issues/new/choose) gibt es fertige Formulare für *Problem* und *Idee*. Fragen, Erfahrungen und eure Stationen gehören in die [Discussions](https://github.com/oe3julian-lab/nodewacht/discussions). Bitte keine Nachrichteninhalte, Schlüssel oder genauen Standorte angeben.

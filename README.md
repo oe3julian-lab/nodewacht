@@ -158,7 +158,7 @@ Der Leitstand passt sich jedem Bildschirm an. Das Kommandocenter lässt sich wie
 | 🌐 [Fernzugriff](docs/fernzugriff.md) | übers Internet verbinden – auch am iPhone |
 | ❓ [Fragen & Lösungen](docs/faq.md) | wenn etwas hakt |
 
-Fehler gefunden oder eine Idee? **[Meldung schreiben](https://github.com/oe3julian-lab/nodewacht/issues/new/choose)** – mit fertigen Formularen für Probleme, Ideen und Fragen.
+Fehler gefunden oder eine Idee? **[Meldung schreiben](https://github.com/oe3julian-lab/nodewacht/issues/new/choose)** – mit fertigen Formularen für Probleme und Ideen. Fragen und eure Stationen: **[Discussions](https://github.com/oe3julian-lab/nodewacht/discussions)**.
 
 ## 🔐 Datensparsam by Design
 
@@ -186,7 +186,7 @@ even on iPhone), create **private groups with QR-code invites**, and **flash Hel
 | 🌐 [Remote access](docs/en/remote-access.md) | connect over the internet – even on iPhone |
 | ❓ [FAQ](docs/en/faq.md) | when something gets stuck |
 
-Found a bug or have an idea? [Open an issue](https://github.com/oe3julian-lab/nodewacht/issues/new/choose) – English is welcome.
+Found a bug or have an idea? [Open an issue](https://github.com/oe3julian-lab/nodewacht/issues/new/choose) – English is welcome. Questions and show-and-tell: [Discussions](https://github.com/oe3julian-lab/nodewacht/discussions).
 
 *Keywords: LoRa, LoRa mesh, off-grid messaging, mesh network, Heltec V4, Heltec V3, Heltec V2, ESP32, web flasher,
 Web Bluetooth, Web Serial, PWA, amateur radio, EU868, Austria.*

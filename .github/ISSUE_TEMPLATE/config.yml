@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: 💬 Fragen & Austausch / Questions & community
+    url: https://github.com/oe3julian-lab/nodewacht/discussions
+    about: Fragen, eure Stationen und Ideen in den Discussions. / Questions, your stations and ideas in Discussions.
   - name: 📚 Anleitungen & FAQ / Guides
     url: https://github.com/oe3julian-lab/nodewacht#-anleitungen
     about: Viele Fragen sind hier schon beantwortet. / Many questions are already answered here.

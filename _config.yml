@@ -40,6 +40,10 @@ defaults:
     values:
       description: >-
         Den eigenen LoRa-Node übers Internet bedienen: Fernzugriff per Zugangscode über nodewacht.at, auch vom iPhone in Safari.
+  - scope: { path: "docs/CONTRIBUTING.md" }
+    values:
+      description: >-
+        Problem melden, Idee einreichen oder Fragen stellen: so hilfst du NODEWACHT am schnellsten weiter – mit Vorlage und Datenschutz-Hinweisen.
   - scope: { path: "docs/faq.md" }
     values:
       description: >-

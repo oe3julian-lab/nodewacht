@@ -1,0 +1,29 @@
+name: 💡 Idee / Feature request
+description: Vorschlag für eine neue Funktion oder Verbesserung. / Suggest a feature or improvement.
+labels: ["idee"]
+body:
+  - type: dropdown
+    id: bereich
+    attributes:
+      label: Bereich / Area
+      options:
+        - Leitstand (nodewacht.at)
+        - Kommandocenter (nodewacht.at/app)
+        - Web-Flasher
+        - Fernzugriff / Remote access
+        - Firmware
+        - Anleitungen / Guides
+    validations:
+      required: true
+  - type: textarea
+    id: idee
+    attributes:
+      label: Deine Idee / Your idea
+      description: Was soll NODEWACHT können? / What should NODEWACHT be able to do?
+    validations:
+      required: true
+  - type: textarea
+    id: warum
+    attributes:
+      label: Wofür brauchst du das? / Why do you need it?
+      description: Eine kurze Situation aus der Praxis hilft sehr. / A short real-world example helps a lot.

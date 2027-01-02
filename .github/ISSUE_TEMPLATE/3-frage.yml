@@ -1,0 +1,19 @@
+name: ❓ Frage / Question
+description: Du kommst nicht weiter? Frag einfach. / Stuck? Just ask.
+labels: ["frage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Schau gern zuerst in die [Fragen & Lösungen](https://github.com/oe3julian-lab/nodewacht/blob/main/docs/faq.md) ([FAQ in English](https://github.com/oe3julian-lab/nodewacht/blob/main/docs/en/faq.md)).
+  - type: textarea
+    id: frage
+    attributes:
+      label: Deine Frage / Your question
+    validations:
+      required: true
+  - type: input
+    id: umgebung
+    attributes:
+      label: Gerät, Browser, Verbindungsart (optional) / Device, browser, connection
+      placeholder: z. B. Heltec V3, Chrome am Android-Handy, Bluetooth

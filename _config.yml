@@ -1,0 +1,25 @@
+# Einstellungen für die Webseite auf GitHub Pages (keine Software, nur Titel und Beschreibung für Suchmaschinen)
+title: NODEWACHT – Leitstand für LoRa-Mesh
+description: >-
+  LoRa-Mesh-Funknetz live im Browser: Live-Radar, Chat ohne Handynetz, Gruppen per QR-Code und
+  Web-Flasher für Heltec V3/V2 – ohne Anmeldung, ohne App. Off-Grid-Kommunikation aus Österreich.
+url: https://oe3julian-lab.github.io
+baseurl: /nodewacht
+lang: de-AT
+logo: /assets/projektbild.png
+author: OE3julian
+theme: jekyll-theme-midnight
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+social:
+  name: NODEWACHT
+  links:
+    - https://nodewacht.at
+    - https://github.com/oe3julian-lab/nodewacht
+defaults:
+  - scope: { path: "" }
+    values:
+      image: /assets/social-preview.png
+webmaster_verifications:
+  google: B62UOAjorqQ_be2-d_LyAMBHwlGYxzYqyBcLDsc_eLg

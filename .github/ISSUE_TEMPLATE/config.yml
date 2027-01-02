@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📚 Anleitungen & FAQ / Guides
+    url: https://github.com/oe3julian-lab/nodewacht#-anleitungen
+    about: Viele Fragen sind hier schon beantwortet. / Many questions are already answered here.
+  - name: 🛰️ Leitstand live / Live control room
+    url: https://nodewacht.at
+    about: Das Funknetz live ansehen. / Watch the mesh live.

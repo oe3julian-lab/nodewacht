@@ -1,0 +1,24 @@
+---
+---
+/* NODEWACHT-Look für die GitHub-Pages-Webseite: nur Farben und Schrift, kein Programmcode. */
+@import "{{ site.theme }}";
+
+:root { --nw-bg: #05080a; --nw-panel: #0b1217; --nw-line: #16313a; --nw-green: #35f2a1; --nw-amber: #ffb347; --nw-blue: #4fb3ff; --nw-text: #d7e6ea; }
+
+body { background: radial-gradient(ellipse at top, #0c1a1f 0%, var(--nw-bg) 60%) fixed; color: var(--nw-text); text-shadow: none; }
+#header { background: rgba(5, 8, 10, .92); border-bottom: 1px solid var(--nw-line); box-shadow: 0 0 24px rgba(53, 242, 161, .08); }
+#header nav li.fork a, #header nav li.downloads a, #header nav li.title a { color: var(--nw-green); }
+#container { background: transparent; }
+.inner { max-width: 860px; }
+h1, h2, h3, h4 { color: #fff; text-shadow: 0 0 18px rgba(53, 242, 161, .25); letter-spacing: .01em; }
+h2 { border-bottom: 1px solid var(--nw-line); padding-bottom: .3em; }
+a { color: var(--nw-green); }
+a:hover { color: var(--nw-amber); }
+strong { color: #fff; }
+hr { border: 0; border-top: 1px solid var(--nw-line); background: none; height: 0; }
+table { border-collapse: collapse; width: 100%; background: var(--nw-panel); border: 1px solid var(--nw-line); border-radius: 8px; overflow: hidden; }
+th { background: #0f1c22; color: var(--nw-green); }
+th, td { border: 1px solid var(--nw-line); padding: .5em .8em; }
+code, pre { background: var(--nw-panel) !important; border: 1px solid var(--nw-line); color: var(--nw-blue); border-radius: 6px; }
+blockquote { border-left: 3px solid var(--nw-amber); background: rgba(255, 179, 71, .06); color: var(--nw-text); padding: .4em 1em; }
+img { border-radius: 10px; max-width: 100%; }

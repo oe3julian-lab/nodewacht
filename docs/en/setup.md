@@ -5,7 +5,7 @@
 This guide takes you from the unboxed device to your first message.
 
 ## What you need
-- a **Heltec WiFi LoRa 32 V4** or **V3** (or V2.1/V2.0) with the **antenna attached** – never transmit without an antenna
+- a **Heltec WiFi LoRa 32 V4** or **V3** with the **antenna attached** – never transmit without an antenna
 - a **USB data cable** (many cables only charge – if in doubt, use a phone cable)
 - a computer with **Chrome or Edge**
 - optionally a phone for Bluetooth (Android with Chrome) or for remote access over the internet (any phone)

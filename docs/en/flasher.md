@@ -10,12 +10,12 @@ Install firmware on your device straight from the browser – no installation, n
 ### 1 · Device
 | Choice | For |
 |---|---|
-| **Heltec V4 (OLED / TFT, also R8)** | latest Heltec generation (ESP32-S3, native USB, also with GPS) |
+| **Heltec V4 (OLED)** | latest Heltec generation (ESP32-S3, native USB, also with GPS) |
 | **Heltec V3** | ESP32-S3 with CP2102 USB bridge |
-| **Heltec V2.1 / V2.0** | older Heltec boards (ESP32) |
-| **Heltec V4 / V3 · NODEWACHT Edition** | modified build with Bluetooth improvements and WiFi fallback (see below) |
 
-Before writing, the flasher checks the chip and the USB connection (V4 = native USB, V3/V2 = USB bridge). If your choice does not match the connected device, it stops without changing anything.
+The flasher always installs the **NODEWACHT firmware** with more stable Bluetooth and Wi-Fi with Bluetooth fallback. More boards (V4 with TFT display, V4 R8, V2) will follow.
+
+Before writing, the flasher checks the chip and the USB connection (V4 = native USB, V3 = USB bridge). If your choice does not match the connected device, it stops without changing anything.
 
 ### 2 · Mode
 - **Update** – settings, channels and keys are kept.

@@ -3,7 +3,7 @@
 </p>
 
 <h3 align="center">Dein Funknetz. Live. Im Browser.</h3>
-<p align="center"><i>LoRa-Mesh-Leitstand · Off-Grid-Chat ohne Handynetz · Web-Flasher für Heltec V4, V3 &amp; V2 · Made in Austria</i></p>
+<p align="center"><i>LoRa-Mesh-Leitstand · Off-Grid-Chat ohne Handynetz · Web-Flasher für Heltec V4 &amp; V3 · Made in Austria</i></p>
 <p align="center">🇬🇧 <a href="#-in-english">English version below</a></p>
 
 <p align="center">
@@ -108,7 +108,7 @@ Reißt die Verbindung ab, holt sich das Kommandocenter sie **von selbst zurück*
 
 <p align="center"><img src="assets/flasher.png" alt="Web-Flasher" width="100%"></p>
 
-1. **Anstecken** – Heltec V4, V3 oder V2 per USB-Datenkabel
+1. **Anstecken** – Heltec V4 oder V3 per USB-Datenkabel
 2. **Wählen** – Gerät, Band (EU_868 oder EU_433), Name, Bluetooth oder WLAN
 3. **Flashen** – im Browser zusehen, wie der Balken voll wird
 4. **Funken** – [Kommandocenter](https://nodewacht.at/app/) öffnen und lossenden
@@ -171,7 +171,7 @@ Fehler gefunden oder eine Idee? **[So meldest du es](docs/CONTRIBUTING.md)** –
 
 **NODEWACHT** is a browser-based control center for **LoRa mesh radio networks**: watch the mesh live on a radar,
 chat **without cellular or internet** through your own LoRa node (Bluetooth, USB or remotely over the internet –
-even on iPhone), create **private groups with QR-code invites**, and **flash Heltec V4/V3/V2 boards right in the browser**
+even on iPhone), create **private groups with QR-code invites**, and **flash Heltec V4/V3 boards right in the browser**
 (Web Serial), including region (EU_868/EU_433), frequency slot, device name and Wi-Fi setup. No account, no app install.
 
 ➜ Live: **[nodewacht.at](https://nodewacht.at)** · Control center: **[nodewacht.at/app](https://nodewacht.at/app/)** · Web flasher: **[nodewacht.at/app/#flasher](https://nodewacht.at/app/#flasher)**
@@ -188,7 +188,7 @@ even on iPhone), create **private groups with QR-code invites**, and **flash Hel
 
 Found a bug or have an idea? [Open an issue](docs/CONTRIBUTING.md#-in-english) – English is welcome. Questions and show-and-tell: [Discussions](https://github.com/oe3julian-lab/nodewacht/discussions).
 
-*Keywords: LoRa, LoRa mesh, off-grid messaging, mesh network, Heltec V4, Heltec V3, Heltec V2, ESP32, web flasher,
+*Keywords: LoRa, LoRa mesh, off-grid messaging, mesh network, Heltec V4, Heltec V3, ESP32, web flasher,
 Web Bluetooth, Web Serial, PWA, amateur radio, EU868, Austria.*
 
 ## 🤝 Lizenz & Dank

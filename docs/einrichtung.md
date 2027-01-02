@@ -5,7 +5,7 @@
 Diese Anleitung bringt dich vom ausgepackten Gerät bis zur ersten Nachricht.
 
 ## Was du brauchst
-- einen **Heltec WiFi LoRa 32 V4** oder **V3** (oder V2.1/V2.0) mit **angeschraubter Antenne** – nie ohne Antenne senden
+- einen **Heltec WiFi LoRa 32 V4** oder **V3** mit **angeschraubter Antenne** – nie ohne Antenne senden
 - ein **USB-Datenkabel** (viele Kabel können nur laden – im Zweifel das Kabel eines Handys verwenden)
 - einen Computer mit **Chrome oder Edge**
 - optional ein Handy für Bluetooth (Android mit Chrome) oder den Fernzugriff übers Internet (jedes Handy)

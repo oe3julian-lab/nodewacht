@@ -2,7 +2,7 @@
 title: NODEWACHT – Leitstand für LoRa-Mesh
 description: >-
   LoRa-Mesh-Funknetz live im Browser: Live-Radar, Chat ohne Handynetz, Gruppen und private Kanäle
-  per QR-Code, Web-Flasher für Heltec V4, V3 und V2 – ohne Anmeldung, ohne App. Off-Grid aus Österreich.
+  per QR-Code, Web-Flasher für Heltec V4 und V3 – ohne Anmeldung, ohne App. Off-Grid aus Österreich.
 url: https://oe3julian-lab.github.io
 baseurl: /nodewacht
 lang: de-AT
@@ -31,7 +31,7 @@ defaults:
   - scope: { path: "docs/flasher.md" }
     values:
       description: >-
-        Firmware für Heltec V4, V3 und V2 direkt im Browser flashen – mit EU_868-Frequenz, WLAN-Daten und Prüfsumme. Keine Installation, keine Kommandozeile.
+        NODEWACHT-Firmware für Heltec V4 und V3 direkt im Browser flashen – mit EU_868-Frequenz, WLAN-Daten und Prüfsumme. Keine Installation, keine Kommandozeile.
   - scope: { path: "docs/kommandocenter.md" }
     values:
       description: >-
@@ -56,7 +56,7 @@ defaults:
   - scope: { path: "docs/en/flasher.md" }
     values:
       description: >-
-        Flash firmware to Heltec V4, V3 and V2 right from your browser – with EU_868 frequency, Wi-Fi credentials and checksum. No install, no command line.
+        Flash the NODEWACHT firmware to Heltec V4 and V3 right from your browser – with EU_868 frequency, Wi-Fi credentials and checksum. No install, no command line.
       lang: en
   - scope: { path: "docs/en/command-center.md" }
     values:

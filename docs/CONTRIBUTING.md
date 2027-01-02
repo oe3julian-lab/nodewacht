@@ -17,7 +17,7 @@ Vorher lohnt ein Blick in die [Fragen & Lösungen](faq.md) – vieles ist dort s
 ```
 Bereich:        Leitstand / Kommandocenter / Web-Flasher / Fernzugriff / Firmware / Anleitung
 Verbindung:     Bluetooth / USB / übers Internet
-Funkgerät:      Heltec V4 / V3 / V2
+Funkgerät:      Heltec V4 / V3 / anderes
 Firmware:       (im Kommandocenter unter „Gerät“, z. B. 2.7.26.nodewacht2)
 Browser/Gerät:  (z. B. Chrome auf Windows 11, Safari auf iPhone)
 
@@ -47,7 +47,7 @@ Screenshots einfach ins Textfeld ziehen.
 | 💬 **ask a question or show your station** | [**Discussions**](https://github.com/oe3julian-lab/nodewacht/discussions) |
 | 🔐 **report a security issue** | [**Report privately**](https://github.com/oe3julian-lab/nodewacht/security/advisories/new) – please not in public |
 
-Please include: area, connection (Bluetooth/USB/internet), radio (Heltec V4/V3/V2), firmware version, browser/device, steps to reproduce and what you expected.
+Please include: area, connection (Bluetooth/USB/internet), radio (Heltec V4/V3/other), firmware version, browser/device, steps to reproduce and what you expected.
 **Never include** access codes, passwords, Wi-Fi credentials, channel keys, message contents or exact locations.
 
 See also the [FAQ](en/faq.md).

@@ -10,12 +10,12 @@ Firmware direkt aus dem Browser auf dein Gerät spielen – ohne Installation, o
 ### 1 · Gerät
 | Auswahl | Wofür |
 |---|---|
-| **Heltec V4 (OLED / TFT, auch R8)** | neueste Heltec-Generation (ESP32-S3, eingebauter USB, auch mit GPS) |
+| **Heltec V4 (OLED)** | neueste Heltec-Generation (ESP32-S3, eingebauter USB, auch mit GPS) |
 | **Heltec V3** | ESP32-S3 mit USB-Baustein CP2102 |
-| **Heltec V2.1 / V2.0** | ältere Heltec-Boards (ESP32) |
-| **Heltec V4 / V3 · NODEWACHT-Edition** | veränderte Ausgabe mit Verbesserungen für Bluetooth und WLAN-Notfall (siehe unten) |
 
-Der Flasher prüft vor dem Schreiben den Chip und den USB-Anschluss (V4 = eingebauter USB, V3/V2 = USB-Baustein). Passt die Auswahl nicht zum angesteckten Gerät, bricht er ab, ohne etwas zu verändern.
+Aufgespielt wird immer die **NODEWACHT-Firmware** mit stabilerem Bluetooth und WLAN mit Bluetooth-Notfall. Weitere Boards (V4 mit TFT-Display, V4 R8, V2) folgen.
+
+Der Flasher prüft vor dem Schreiben den Chip und den USB-Anschluss (V4 = eingebauter USB, V3 = USB-Baustein). Passt die Auswahl nicht zum angesteckten Gerät, bricht er ab, ohne etwas zu verändern.
 
 ### 2 · Art
 - **Aktualisieren** – Einstellungen, Kanäle und Schlüssel bleiben erhalten.
